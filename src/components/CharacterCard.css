@@ -1,0 +1,29 @@
+.character-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 1rem;
+}
+
+.character-card:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #ffd700;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.2);
+}
+
+.character-card h3 {
+  margin-bottom: 0.5rem;
+  color: #ffd700;
+  font-size: 1.3rem;
+}
+
+.character-card p {
+  color: #b0b0b0;
+  font-size: 0.9rem;
+  margin: 0.25rem 0;
+}
+
