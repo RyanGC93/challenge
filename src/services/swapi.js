@@ -1,4 +1,4 @@
-const BASE_URL = 'https://swapi.dev/api'
+const BASE_URL = 'https://swapi.info/api'
 
 /**
  * Fetches all characters from the Star Wars API
@@ -7,7 +7,7 @@ const BASE_URL = 'https://swapi.dev/api'
  */
 export async function fetchAllCharacters() {
   // TODO: Implement fetching all characters from SWAPI
-  // The endpoint is: https://swapi.dev/api/people/
+  // The endpoint is: https://swapi.info/api/people/
   // Note: The API returns paginated results with a 'next' field
   // You may want to fetch all pages or just the first page for simplicity
   
@@ -27,7 +27,7 @@ export async function fetchAllCharacters() {
  */
 export async function fetchCharacterById(id) {
   // TODO: Implement fetching a single character by ID
-  // The endpoint is: https://swapi.dev/api/people/{id}/
+  // The endpoint is: https://swapi.info/api/people/{id} (trailing slash optional)
   
   try {
     // Your implementation here
@@ -63,7 +63,8 @@ export async function fetchCharacterByUrl(url) {
  */
 export function extractCharacterId(url) {
   // This is a helper function - you can use it if needed
-  const match = url.match(/\/people\/(\d+)\//)
+  // Handles URLs with or without trailing slashes (swapi.info vs swapi.dev format)
+  const match = url.match(/\/people\/(\d+)\/?/)
   return match ? parseInt(match[1], 10) : null
 }
 
